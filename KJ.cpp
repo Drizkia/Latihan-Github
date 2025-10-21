@@ -21,7 +21,6 @@ int main() {
     int pilbarang, jumbel;
     char menu, inp2;
 
-
     cout << "========================================" << endl;
     cout << "    SELAMAT DATANG DI RESKUY STORE     " << endl;
     cout << "========================================" << endl;
